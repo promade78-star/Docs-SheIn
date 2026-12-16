@@ -1,2 +1,2 @@
 # Docs-SheIn
-Public documentation repository
+ documentation repository
